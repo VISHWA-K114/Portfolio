@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "name": "Vishwa K",
+    "title": "Full-Stack Developer",
+    "location": "Dharapuram, Tamil Nadu",
+    "email": "vishwaclg114@gmail.com",
+    "phone": "+91 97860 81912",
+    "github": "https://github.com/VISHWA-K114",
+    "linkedin": "https://www.linkedin.com/in/vishwa-k06/",
+    "ogImage": "https://vishwa-k.dev/og-image.png",
+    "themeColor": "#1F6B5B"
+  },
+  "hero": {
+    "eyebrow": "Interface-first full-stack developer",
+    "headline": "Interfaces, logic & data—<br><span class=\"accent\">built end to end.</span>",
+    "subtext": "Information Technology undergraduate building responsive web applications across front end, back end and data. Practical experience with Java, Python, JavaScript, React and MongoDB.",
+    "cta": {
+      "primary": { "text": "See Flagship Project", "href": "#featured-case-study" },
+      "secondary": { "text": "Download Resume", "href": "resume.pdf", "download": true }
+    },
+    "meta": [
+      "Dharapuram, Tamil Nadu",
+      "Graduating 2027",
+      "Nandha College of Technology"
+    ]
+  },
+  "about": {
+    "bio": [
+      "I'm Vishwa — an Information Technology undergraduate from Dharapuram, Tamil Nadu, with practical experience in software development and full-stack web applications.",
+      "I work across Java, Python, JavaScript, React, SQL and MongoDB — building responsive interfaces, implementing application functionality, handling data flows and debugging issues. I'm also familiar with GitHub, UI/UX principles and AI-assisted development tools.",
+      "I'm graduating in 2027 and looking for software development roles where I can contribute to scalable, reliable and maintainable solutions."
+    ],
+    "facts": [
+      { "number": "2", "label": "Internships — Prodigy InfoTech & Crescent Info Tech" },
+      { "number": "4", "label": "Full-stack projects — Medicine Expiry, Employee Management, Smart Home, BDD Testing" },
+      { "number": "4", "label": "Certifications — Google, Coursera, Anthropic, n8n (2026)" },
+      { "number": "2027", "label": "Expected graduation — Nandha College of Technology" }
+    ],
+    "photo": "photo.jpg"
+  },
+  "featuredCaseStudy": {
+    "id": "sems",
+    "title": "Smart Employee Management System",
+    "subtitle": "Flagship work",
+    "description": "Employee records kept in spreadsheets are error-prone and hard to maintain. This web application centralises employee information in one place.",
+    "role": "Employee data entry, record management, database integration, responsive UI",
+    "stack": ["Python", "HTML", "CSS", "JavaScript", "MongoDB"],
+    "outcome": "Web-based application to maintain employee records with a responsive interface and MongoDB integration",
+    "stats": [
+      { "value": "128", "label": "Employees", "accent": false },
+      { "value": "12", "label": "Departments", "accent": false },
+      { "value": "3", "label": "Roles", "accent": true }
+    ],
+    "chartData": [70, 90, 55, 80, 65],
+    "techBadge": "Python + MongoDB",
+    "links": {
+      "caseStudy": "projects/sems/",
+      "github": "https://github.com/VISHWA-K114/SEMS"
+    },
+    "visual": {
+      "type": "dashboard",
+      "sidebarItems": ["Overview", "Employees", "Records", "Search", "Settings"]
+    }
+  },
+  "projects": [
+    {
+      "id": "sketch-room",
+      "title": "Sketch Room",
+      "description": "Remote teams juggle separate tools for calls, whiteboards, and presentations with no access control or team isolation.",
+      "problem": "Remote teams juggle separate tools for calls, whiteboards, and presentations with no access control or team isolation.",
+      "role": "Full-stack design and development: UI/UX, canvas tooling, auth, RBAC, workspace management, export features",
+      "stack": ["React", "Node.js", "MongoDB", "WebSockets", "Socket.io", "JWT", "Canvas API"],
+      "outcome": "Single platform replacing meeting, whiteboard, and presentation tools with password-protected rooms, isolated workspaces, and three-tier role control.",
+      "featured": true,
+      "visual": { "type": "sketch" },
+      "links": {
+        "demo": "#",
+        "github": "#",
+        "caseStudy": "/projects/sketch-room/"
+      }
+    },
+    {
+      "id": "smart-home",
+      "title": "Smart Home Appliances",
+      "description": "Manual switches are rigid, inaccessible for mobility-limited users, and waste energy when forgotten.",
+      "problem": "Manual switches are rigid, inaccessible for mobility-limited users, and waste energy when forgotten.",
+      "role": "IoT system design, sensor/device integration, gesture and voice command logic",
+      "stack": ["IoT", "Python", "Gesture Recognition", "Voice Assistant", "Sensors", "ESP32"],
+      "outcome": "Working prototype controlling appliances hands-free via gestures and voice, combining IoT hardware with intelligent input recognition.",
+      "featured": false,
+      "visual": { "type": "smart-home" },
+      "links": {
+        "github": "https://github.com/VISHWA-K114/AI-Smart-Home"
+      }
+    },
+    {
+      "id": "bdd-framework",
+      "title": "BDD Automation Testing Framework",
+      "description": "Manual testing is slow, error-prone, and unreadable by non-technical teammates.",
+      "problem": "Manual testing is slow, error-prone, and unreadable by non-technical teammates.",
+      "role": "Framework design, Page Object Model, Gherkin scenarios, test case implementation",
+      "stack": ["Java", "Selenium", "Cucumber", "TestNG"],
+      "outcome": "Reusable framework evaluating UI behavior across test cases with plain-English (Given/When/Then) scenarios anyone can understand.",
+      "featured": false,
+      "visual": { "type": "bdd" },
+      "links": {
+        "github": "https://github.com/VISHWA-K114/BDD-Test-Framework",
+        "caseStudy": "/projects/bdd-framework/"
+      }
+    },
+    {
+      "id": "medi-expire",
+      "title": "MEDI EXPIRE ALERT SYSTEM",
+      "description": "Medicine expiry dates are easy to miss, leading to waste and unsafe stock.",
+      "problem": "Medicine expiry dates are easy to miss, leading to waste and unsafe stock.",
+      "role": "Responsive UI, data entry, expiry-status tracking, alert display",
+      "stack": ["JavaScript", "HTML", "CSS", "MongoDB"],
+      "outcome": "Responsive application for recording medicines, tracking expiry dates and surfacing expired and near-expiry stock, built on structured data flows.",
+      "featured": false,
+      "visual": { "type": "medi" },
+      "links": {
+        "github": "https://github.com/VISHWA-K114/Medi-Expire",
+        "caseStudy": "projects/medi-expire/"
+      }
+    }
+  ],
+  "skills": {
+    "categories": [
+      {
+        "name": "Programming Languages",
+        "icon": "brain",
+        "items": ["Java", "Python", "SQL"]
+      },
+      {
+        "name": "Web Development",
+        "icon": "palette",
+        "items": ["HTML5", "CSS3", "JavaScript", "React", "Responsive Web Design"]
+      },
+      {
+        "name": "Backend & Database",
+        "icon": "database",
+        "items": ["Node.js", "MongoDB"]
+      },
+      {
+        "name": "Development Tools",
+        "icon": "tools",
+        "items": ["Git", "GitHub", "VS Code", "Figma"]
+      }
+    ]
+  },
+  "process": {
+    "title": "How I Work",
+    "steps": [
+      { "number": "01", "title": "Discover", "description": "Understand the problem, constraints, and who I'm building for before writing a single line." },
+      { "number": "02", "title": "Build", "description": "Develop front-end and back-end together, so interface, logic and data layers all line up." },
+      { "number": "03", "title": "Validate", "description": "Test, debug and iterate. Does it solve the problem and hold up on edge cases?" },
+      { "number": "04", "title": "Refine", "description": "Polish usability, document decisions and ship with a clean handoff." }
+    ]
+  },
+  "experience": [
+    {
+      "date": "April 2026 – May 2026",
+      "title": "Full-Stack Web Development Intern",
+      "company": "Prodigy InfoTech",
+      "bullets": [
+        "Developed responsive web application features across front-end and back-end modules using modern web technologies",
+        "Implemented input validation, UI behaviour, data handling and responsive design",
+        "Debugged application issues and refined features to improve usability, functionality and overall user experience"
+      ]
+    },
+    {
+      "date": "June 2025 – August 2025",
+      "title": "Software Developer Intern",
+      "company": "Crescent Info Tech, Erode",
+      "bullets": [
+        "Developed application features using Java and web technologies while following structured software development practices",
+        "Implemented application logic and contributed to functional, user-focused software features",
+        "Worked with development workflows and debugging practices to identify and resolve application issues"
+      ]
+    }
+  ],
+  "education": {
+    "degree": "B.Tech in Information Technology",
+    "school": "Nandha College of Technology (Autonomous)",
+    "period": "2023 – 2027",
+    "cgpa": "7.5/10"
+  },
+  "certifications": [
+    {
+      "name": "Google AI Essentials",
+      "issuer": "Google, Coursera",
+      "year": "2026",
+      "icon": "ai",
+      "description": "Foundations of using generative AI tools effectively and responsibly."
+    },
+    {
+      "name": "Graphic Design",
+      "issuer": "Coursera",
+      "year": "2026",
+      "icon": "design",
+      "description": "Visual design fundamentals that support interface work."
+    },
+    {
+      "name": "Claude Code in Action",
+      "issuer": "Anthropic",
+      "year": "2026",
+      "icon": "code",
+      "description": "Hands-on AI-assisted development workflows."
+    },
+    {
+      "name": "Advanced n8n AI Workflows",
+      "issuer": "Free Academy.AI",
+      "year": "2026",
+      "icon": "workflow",
+      "description": "Building automated workflows with AI and integrations."
+    }
+  ],
+  "exploring": [
+    {
+      "title": "AI-Assisted Development",
+      "icon": "automation",
+      "description": "Using AI tools such as Claude Code to build, debug and review software faster without losing code quality."
+    },
+    {
+      "title": "Workflow Automation",
+      "icon": "repeat",
+      "description": "Designing AI-powered automations with n8n to connect services and remove repetitive work."
+    },
+    {
+      "title": "Scalable Software",
+      "icon": "growth",
+      "description": "Writing reliable, maintainable code and learning how applications grow from small projects to production systems."
+    }
+  ],
+  "contact": {
+    "headline": "Let's build something.",
+    "subtext": "I'm open to internships, projects, or just a good conversation. Reach out and let's see what we can make together.",
+    "links": [
+      { "icon": "mail", "text": "vishwaclg114@gmail.com", "href": "mailto:vishwaclg114@gmail.com" },
+      { "icon": "phone", "text": "+91 97860 81912", "href": "tel:+919786081912" },
+      { "icon": "github", "text": "github.com/VISHWA-K114", "href": "https://github.com/VISHWA-K114", "external": true },
+      { "icon": "linkedin", "text": "linkedin.com/in/vishwa-k06", "href": "https://www.linkedin.com/in/vishwa-k06/", "external": true }
+    ],
+    "formAction": "https://formspree.io/f/xyzabc123"
+  },
+  "footer": {
+    "copyright": "Built from scratch with HTML, CSS & JS · Dharapuram, Tamil Nadu",
+    "exploring": "Currently exploring: AI-assisted development & workflow automation",
+    "links": [
+      { "text": "GitHub", "href": "https://github.com/VISHWA-K114", "external": true },
+      { "text": "LinkedIn", "href": "https://www.linkedin.com/in/vishwa-k06/", "external": true },
+      { "text": "Resume", "href": "resume.pdf", "download": true },
+      { "text": "Guidelines", "href": "guidelines.html" },
+      { "text": "Terms & Conditions", "href": "terms.html" }
+    ]
+  }
+}

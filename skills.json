@@ -1,0 +1,145 @@
+{
+  "sharedSkillsDirectory": "/home/vishwa/Documents/opencode-shared/.agents/skills",
+  "skills": [
+    {
+      "id": "frontend-design",
+      "name": "Frontend Design",
+      "source": "anthropics/skills",
+      "path": "/home/vishwa/Documents/opencode-shared/.agents/skills/frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "useCases": [
+        "Designing new pages or components",
+        "Creating a visual identity",
+        "Typography and color palette decisions",
+        "Layout and composition choices",
+        "Avoiding generic/AI-default design patterns"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "web-design-guidelines",
+      "name": "Web Design Guidelines",
+      "source": "vercel-labs/agent-skills",
+      "path": "/home/vishwa/Documents/opencode-shared/.agents/skills/web-design-guidelines",
+      "description": "Review UI code for Web Interface Guidelines compliance. Covers spacing, typography, interaction, accessibility, and responsive design.",
+      "useCases": [
+        "Reviewing UI for accessibility compliance",
+        "Auditing design against best practices",
+        "Checking spacing, typography, contrast",
+        "Verifying responsive behavior",
+        "Pre-delivery UI quality checks"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI/UX Pro Max",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "path": "/home/vishwa/Documents/opencode-shared/.agents/skills/ui-ux-pro-max",
+      "description": "Comprehensive UI/UX design intelligence with 80 searchable styles, 194 product palettes, 74 font pairings, 141 UX guidelines, 20 GSAP presets, 25 chart types, and 23 technology stacks.",
+      "useCases": [
+        "New project/page visual direction (--design-system)",
+        "Component-level UX bugs or improvements",
+        "Accessibility, touch targets, interaction patterns",
+        "Animation and motion design (GSAP)",
+        "Color, typography, layout decisions",
+        "Stack-specific implementation guidance",
+        "Design tokens generation (CSS variables or W3C DTCG JSON)"
+      ],
+      "commands": {
+        "designSystem": "python scripts/search.py \"<product_type> <industry> <keywords>\" --design-system -p \"Project Name\"",
+        "targetedUx": "python scripts/search.py \"<keyword>\" --domain ux",
+        "stackGuidance": "python scripts/search.py \"<keyword>\" --stack nextjs",
+        "tokens": "python scripts/search.py \"<query>\" --design-system --tokens css"
+      },
+      "priority": "high"
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "source": "supabase/agent-skills",
+      "path": "/home/vishwa/Documents/opencode-shared/.agents/skills/supabase",
+      "description": "Complete Supabase guidance covering Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues, and all client integrations.",
+      "useCases": [
+        "Any Supabase-related task (Database, Auth, Edge Functions, Realtime, Storage)",
+        "Schema design, migrations, RLS policies",
+        "Supabase CLI or MCP server usage",
+        "Debugging Supabase errors",
+        "Security audits for auth, RLS, views, storage",
+        "Declarative schemas or imperative migrations"
+      ],
+      "keyPrinciples": [
+        "Always verify against changelog and current docs",
+        "Enable RLS on every exposed table",
+        "Never use user_metadata for authorization",
+        "Use TO authenticated with ownership predicates",
+        "Prefer SECURITY INVOKER functions"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Web App Testing",
+      "source": "anthropics/skills",
+      "path": "/home/vishwa/Documents/opencode-shared/.agents/skills/webapp-testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing screenshots, and viewing browser logs.",
+      "useCases": [
+        "Writing Playwright tests for web applications",
+        "Automating browser interactions",
+        "Visual regression testing",
+        "Debugging UI behavior",
+        "Capturing console logs during automation",
+        "Testing static HTML or dynamic webapps"
+      ],
+      "helpers": [
+        "scripts/with_server.py - Manages server lifecycle for testing"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "agent-browser",
+      "name": "Agent Browser",
+      "source": "vercel-labs/agent-browser",
+      "path": "/home/vishwa/Documents/opencode-shared/.agents/skills/agent-browser",
+      "description": "Fast browser automation CLI for AI agents. Chrome/Chromium via CDP with accessibility-tree snapshots and compact @eN element refs. Use for navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Also supports Electron desktop apps, Slack automation, exploratory testing, and cloud browsers.",
+      "useCases": [
+        "Browser automation tasks (navigate, click, fill, screenshot, scrape)",
+        "Testing web applications programmatically",
+        "Automating Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify)",
+        "Slack workspace automation",
+        "Exploratory testing, QA, bug hunts",
+        "Running browser automation in Vercel Sandbox or AWS AgentCore"
+      ],
+      "commands": {
+        "install": "npm i -g agent-browser && agent-browser install",
+        "coreWorkflow": "agent-browser skills get core",
+        "electron": "agent-browser skills get electron",
+        "slack": "agent-browser skills get slack",
+        "dogfood": "agent-browser skills get dogfood",
+        "list": "agent-browser skills list"
+      },
+      "keyFeatures": [
+        "Fast native Rust CLI, not a Node.js wrapper",
+        "Works with any AI agent (Cursor, Claude Code, Codex, Continue, Windsurf, etc.)",
+        "Chrome/Chromium via CDP with no Playwright or Puppeteer dependency",
+        "Accessibility-tree snapshots with element refs for reliable interaction",
+        "Sessions, authentication vault, state persistence, video recording",
+        "Specialized skills for Electron apps, Slack, exploratory testing, cloud providers"
+      ],
+      "priority": "high"
+    }
+  ],
+  "skillSelectionGuide": {
+    "newProjectDesign": ["frontend-design", "ui-ux-pro-max"],
+    "uiReviewAudit": ["web-design-guidelines", "frontend-design", "ui-ux-pro-max"],
+    "componentDesign": ["ui-ux-pro-max", "frontend-design", "web-design-guidelines"],
+    "supabaseBackend": ["supabase"],
+    "testingE2E": ["webapp-testing", "ui-ux-pro-max"],
+    "browserAutomation": ["agent-browser", "webapp-testing"],
+    "accessibility": ["web-design-guidelines", "ui-ux-pro-max"],
+    "animationMotion": ["ui-ux-pro-max", "frontend-design"],
+    "designTokens": ["ui-ux-pro-max"],
+    "electronAutomation": ["agent-browser"],
+    "slackAutomation": ["agent-browser"]
+  }
+}

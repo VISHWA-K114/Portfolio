@@ -1,0 +1,9 @@
+# Robots.txt for Vishwa K Portfolio
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://vishwa-k.dev/sitemap.xml
+
+# Disallow private/admin paths (none currently)
+# Disallow: /private/

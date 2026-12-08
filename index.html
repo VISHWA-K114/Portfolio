@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Vishwa K — Full-Stack Developer building responsive interfaces, application logic and data flows with Java, Python, JavaScript, React and MongoDB.">
+  <meta name="theme-color" content="#1F6B5B">
+  <title>Vishwa K | Full-Stack Developer</title>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vishwa-k.dev/">
+  <meta property="og:title" content="Vishwa K | Full-Stack Developer">
+  <meta property="og:description"
+    content="Full-stack developer. Java, Python, React, MongoDB. Prodigy InfoTech & Crescent Info Tech intern.">
+  <meta property="og:image" content="https://vishwa-k.dev/og-image.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://vishwa-k.dev/">
+  <meta property="twitter:title" content="Vishwa K | Full-Stack Developer">
+  <meta property="twitter:description"
+    content="Full-stack developer. Java, Python, React, MongoDB. Prodigy InfoTech & Crescent Info Tech intern.">
+  <meta property="twitter:image" content="https://vishwa-k.dev/og-image.png">
+
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vishwa K",
+    "jobTitle": "Full-Stack Developer",
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dharapuram",
+        "addressRegion": "Tamil Nadu",
+        "addressCountry": "IN"
+      }
+    },
+    "sameAs": [
+      "https://github.com/VISHWA-K114",
+      "https://www.linkedin.com/in/vishwa-k06/"
+    ]
+  }
+  </script>
+
+  <!-- Favicon: inline SVG lightning bolt -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F6B5B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><polygon points='13 2 3 14 12 14 11 22 21 10 12 10 13 2'></svg>">
+
+  <!-- Google Fonts with preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Performance hints -->
+  <link rel="dns-prefetch" href="https://vishwa-k.dev">
+
+  <!-- Preload hero background image -->
+  <link rel="preload" as="image" href="background.md/background_image.png">
+  <link rel="preload" as="image" href="background.md/logo.png">
+
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="halftone-reveal.css">
+</head>
+
+<body>
+  <!-- Loading Overlay — Halftone Logo Reveal -->
+  <div id="loading-overlay" class="loading-overlay" aria-hidden="true" role="status" aria-label="Loading portfolio">
+    <div class="loading-inner">
+      <div class="logo-loader" aria-hidden="true">
+        <div class="loader-dots" aria-hidden="true"></div>
+        <img src="background.md/logo.png" alt="Vishwa K" class="loader-logo" width="160" height="160">
+        <div class="loader-ring" aria-hidden="true"></div>
+      </div>
+      <p class="loading-text">Loading portfolio</p>
+    </div>
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- 0. NAV -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo" aria-label="Vishwa K — Home">
+        <span class="nav-logo-text">Vishwa K</span><span class="nav-logo-accent">.</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <ul id="nav-menu" class="nav-menu" role="menubar">
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#featured-case-study" class="nav-link" role="menuitem">Work</a></li>
+        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" role="switch" aria-checked="false"
+        title="Toggle theme">
+        <svg class="theme-icon theme-icon--sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon theme-icon--moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <main id="main-content">
+    <!-- 1. HERO -->
+    <section id="hero" class="hero section reveal">
+      <div id="hero-halftone" class="hero-bg" aria-hidden="true" style="touch-action: pan-y;"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Interface-first full-stack developer</p>
+          <h1 class="hero-headline gradient-text">
+            Interfaces, logic & data—<br>
+            <span class="accent">built end to end.</span>
+          </h1>
+          <p class="hero-sub">Information Technology undergraduate building
+            responsive web applications across front
+            end, back end and data. Practical experience with Java, Python, JavaScript, React and MongoDB.</p>
+          <div class="hero-cta">
+            <a href="#featured-case-study" class="btn btn-primary">See Flagship Project</a>
+            <a href="resume.pdf" class="btn btn-outline" download>Download Resume ↓</a>
+          </div>
+        </div>
+      </div>
+      <!-- Marquee -->
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track" id="marquee-track">
+          <!-- Duplicated via JS for seamless loop -->
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" aria-hidden="true">
+
+    <!-- 2. ABOUT -->
+    <section id="about" class="about section reveal">
+      <div class="container">
+        <p class="section-label">Who I Am</p>
+        <h2 class="section-title">About me</h2>
+        <div class="about-grid">
+          <div class="about-photo-wrap">
+            <div class="about-photo">
+              <img src="photo.jpg" alt="Vishwa K — Full-Stack Developer" loading="lazy" width="896" height="1067">
+            </div>
+          </div>
+          <div class="about-content">
+            <div class="about-bio">
+              <p>I'm Vishwa — an Information Technology undergraduate from Dharapuram, Tamil Nadu, with practical
+                experience in software development and full-stack web applications.</p>
+              <p>I work across Java, Python, JavaScript, React, SQL and MongoDB — building responsive interfaces,
+                implementing application functionality, handling data flows and debugging issues. I'm also familiar with
+                GitHub, UI/UX principles and AI-assisted development tools.</p>
+              <p>I'm graduating in 2027 and looking for software development roles where I can contribute to scalable,
+                reliable and maintainable solutions.</p>
+            </div>
+            <div class="fact-cards">
+              <article class="fact-card">
+                <p class="fact-number">2</p>
+                <p class="fact-label">Internships — Prodigy InfoTech & Crescent Info Tech</p>
+              </article>
+              <article class="fact-card">
+                <p class="fact-number">2</p>
+                <p class="fact-label">Full-stack projects — Medicine Expiry, Employee Management</p>
+              </article>
+              <article class="fact-card">
+                <p class="fact-number">4</p>
+                <p class="fact-label">Certifications — Google, Coursera, Anthropic, n8n (2026)</p>
+              </article>
+              <article class="fact-card">
+                <p class="fact-number">2027</p>
+                <p class="fact-label">Expected graduation — Nandha College of Technology</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" aria-hidden="true">
+
+    <!-- 3. FLAGSHIP CASE STUDY -->
+    <section id="featured-case-study" class="featured-case-study section reveal">
+      <div class="container">
+        <p class="section-label">Featured Project</p>
+        <h2 class="section-title">Flagship work</h2>
+        <article class="featured-case-study-card">
+          <div class="featured-visual featured-visual--sems" aria-hidden="true">
+            <div class="fv-inner">
+              <div class="fv-topbar">
+                <div class="fv-dots">
+                  <span class="fv-dot fv-dot--red" aria-hidden="true"></span>
+                  <span class="fv-dot fv-dot--yellow" aria-hidden="true"></span>
+                  <span class="fv-dot fv-dot--green" aria-hidden="true"></span>
+                </div>
+                <span class="fv-title">SEMS — Admin Dashboard</span>
+              </div>
+              <div class="fv-body">
+                <nav class="fv-sidebar" aria-label="Dashboard navigation">
+                  <a href="#" class="fv-nav-item fv-active" aria-current="page"><span
+                      class="icon icon--overview icon-sm icon-muted" aria-hidden="true"></span> Overview</a>
+                  <a href="#" class="fv-nav-item"><span class="icon icon--users icon-sm icon-muted"
+                      aria-hidden="true"></span> Employees</a>
+                  <a href="#" class="fv-nav-item"><span class="icon icon--records icon-sm icon-muted"
+                      aria-hidden="true"></span> Records</a>
+                  <a href="#" class="fv-nav-item"><span class="icon icon--search icon-sm icon-muted"
+                      aria-hidden="true"></span> Search</a>
+                  <a href="#" class="fv-nav-item"><span class="icon icon--settings icon-sm icon-muted"
+                      aria-hidden="true"></span> Settings</a>
+                </nav>
+                <div class="fv-content">
+                  <div class="fv-stats">
+                    <div class="fv-stat-card">
+                      <p class="fv-stat-num">128</p>
+                      <p class="fv-stat-lbl">Employees</p>
+                    </div>
+                    <div class="fv-stat-card">
+                      <p class="fv-stat-num">12</p>
+                      <p class="fv-stat-lbl">Departments</p>
+                    </div>
+                    <div class="fv-stat-card">
+                      <p class="fv-stat-num accent">3</p>
+                      <p class="fv-stat-lbl">Roles</p>
+                    </div>
+                  </div>
+                  <div class="fv-bar-chart" role="img" aria-label="Department distribution bar chart">
+                    <div class="fv-bar" style="--h: 70%;" aria-hidden="true"></div>
+                    <div class="fv-bar" style="--h: 90%;" aria-hidden="true"></div>
+                    <div class="fv-bar" style="--h: 55%;" aria-hidden="true"></div>
+                    <div class="fv-bar" style="--h: 80%;" aria-hidden="true"></div>
+                    <div class="fv-bar" style="--h: 65%;" aria-hidden="true"></div>
+                  </div>
+                  <span class="fv-badge">🐍 Python + MongoDB</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="featured-content">
+            <p class="eyebrow">Featured Project</p>
+            <h3 class="featured-title">Smart Employee Management System</h3>
+            <p class="featured-problem">Employee records kept in spreadsheets are error-prone and hard to maintain. This
+              web application centralises employee information in one place.</p>
+            <dl class="featured-meta">
+              <div class="meta-item">
+                <dt class="label">Role</dt>
+                <dd>Employee data entry, record management, database integration, responsive UI</dd>
+              </div>
+              <div class="meta-item">
+                <dt class="label">Stack</dt>
+                <dd>Python, HTML, CSS, JavaScript, MongoDB</dd>
+              </div>
+              <div class="meta-item">
+                <dt class="label">Outcome</dt>
+                <dd>Web-based application to maintain employee records with a responsive interface and MongoDB
+                  integration</dd>
+              </div>
+            </dl>
+            <div class="featured-actions">
+              <a href="projects/sems/" class="btn btn-primary">Read Full Case Study</a>
+              <a href="https://github.com/VISHWA-K114/SEMS" class="btn btn-outline" target="_blank"
+                rel="noopener">GitHub Repo →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="divider" aria-hidden="true">
+
+    <!-- 4. PROJECTS -->
+    <section id="projects" class="projects section reveal projects-section">
+      <div class="container">
+        <p class="section-label">Selected Work</p>
+        <h2 class="section-title">Projects I've built</h2>
+        <div class="projects-grid">
+          <!-- Project 1: Sketch Room (Featured, NEW) -->
+          <article class="project-card project-card--featured" style="--delay-index: 0;">
+            <div class="project-visual project-visual--sketch" aria-hidden="true">
+              <div class="pv-browser">
+                <div class="pv-browser-bar">
+                  <div class="pv-dots">
+                    <span class="pv-dot pv-dot--red" aria-hidden="true"></span>
+                    <span class="pv-dot pv-dot--yellow" aria-hidden="true"></span>
+                    <span class="pv-dot pv-dot--green" aria-hidden="true"></span>
+                  </div>
+                  <span class="pv-room-label" aria-label="Room name"><span class="icon icon--lock icon-sm icon-muted"
+                      aria-hidden="true"></span> Room: Design-Sync</span>
+                </div>
+                <div class="pv-toolbar" role="toolbar" aria-label="Canvas tools">
+                  <button class="pv-tool" aria-label="Pen tool"><span class="icon icon--pen icon-sm"
+                      aria-hidden="true"></span></button>
+                  <button class="pv-tool" aria-label="Shapes tool"><span class="icon icon--shape icon-sm"
+                      aria-hidden="true"></span></button>
+                  <button class="pv-tool" aria-label="Text tool"><span class="icon icon--text icon-sm"
+                      aria-hidden="true"></span></button>
+                  <button class="pv-tool" aria-label="Eraser tool"><span class="icon icon--eraser icon-sm"
+                      aria-hidden="true"></span></button>
+                </div>
+                <div class="pv-canvas">
+                  <div class="pv-shape" aria-hidden="true"></div>
+                  <div class="pv-sticky" aria-hidden="true">
+                    <span class="pv-sticky-text">Idea</span>
+                  </div>
+                </div>
+                <div class="pv-participants" role="list" aria-label="Participants">
+                  <div class="pv-avatar" role="listitem" aria-label="Admin user"><span
+                      class="icon icon--user icon-sm icon-muted" aria-hidden="true"></span><span
+                      class="pv-role pv-role--admin">ADMIN</span></div>
+                  <div class="pv-avatar" role="listitem" aria-label="Manager user"><span
+                      class="icon icon--user icon-sm icon-muted" aria-hidden="true"></span><span
+                      class="pv-role pv-role--manager">MANAGER</span></div>
+                  <div class="pv-avatar" role="listitem" aria-label="Staff user"><span
+                      class="icon icon--user icon-sm icon-muted" aria-hidden="true"></span><span
+                      class="pv-role pv-role--staff">STAFF</span></div>
+                </div>
+              </div>
+              <span class="project-badge project-badge--featured">Featured</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Sketch Room</h3>
+              <div class="project-context">
+                <p><strong>Problem:</strong> Remote teams juggle separate tools for calls, whiteboards, and
+                  presentations with no access control or team isolation.</p>
+                <p><strong>Role:</strong> Full-stack design and development: UI/UX, canvas tooling, auth, RBAC,
+                  workspace management, export features</p>
+              </div>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">WebSockets</span>
+                <span class="tag">Socket.io</span>
+                <span class="tag">JWT</span>
+                <span class="tag">Canvas API</span>
+              </div>
+              <p class="project-outcome"><strong>Outcome:</strong> Single platform replacing meeting, whiteboard, and
+                presentation tools with password-protected rooms, isolated workspaces, and three-tier role control.</p>
+              <div class="project-links">
+                <a href="#" class="link-btn" target="_blank" rel="noopener" aria-label="Live Demo">Live Demo →</a>
+                <a href="#" class="link-btn" target="_blank" rel="noopener" aria-label="GitHub Repository">GitHub →</a>
+                <a href="/projects/sketch-room/" class="link-btn" aria-label="Case Study">Case Study →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Smart Home Appliances (REPLACES old Smart Home) -->
+          <article class="project-card" style="--delay-index: 1;">
+            <div class="project-visual project-visual--smarthome" aria-hidden="true">
+              <div class="pv-appliance-grid" role="list" aria-label="Smart home appliances">
+                <button class="pv-appliance" role="listitem" aria-label="Light control">
+                  <span class="pv-appliance-icon" aria-hidden="true"><span
+                      class="icon icon--lightbulb icon-lg icon-accent" aria-hidden="true"></span></span>
+                  <span class="pv-appliance-name">Light</span>
+                </button>
+                <button class="pv-appliance" role="listitem" aria-label="Temperature control">
+                  <span class="pv-appliance-icon" aria-hidden="true"><span
+                      class="icon icon--thermometer icon-lg icon-accent" aria-hidden="true"></span></span>
+                  <span class="pv-appliance-name">Temp</span>
+                </button>
+                <button class="pv-appliance" role="listitem" aria-label="Fan control">
+                  <span class="pv-appliance-icon" aria-hidden="true"><span class="icon icon--fan icon-lg icon-accent"
+                      aria-hidden="true"></span></span>
+                  <span class="pv-appliance-name">Fan</span>
+                </button>
+                <button class="pv-appliance" role="listitem" aria-label="Door control">
+                  <span class="pv-appliance-icon" aria-hidden="true"><span class="icon icon--door icon-lg icon-accent"
+                      aria-hidden="true"></span></span>
+                  <span class="pv-appliance-name">Door</span>
+                </button>
+                <button class="pv-appliance" role="listitem" aria-label="Sensor monitoring">
+                  <span class="pv-appliance-icon" aria-hidden="true"><span class="icon icon--sensor icon-lg icon-accent"
+                      aria-hidden="true"></span></span>
+                  <span class="pv-appliance-name">Sensor</span>
+                </button>
+                <button class="pv-appliance" role="listitem" aria-label="Lock control">
+                  <span class="pv-appliance-icon" aria-hidden="true"><span class="icon icon--lock icon-lg icon-accent"
+                      aria-hidden="true"></span></span>
+                  <span class="pv-appliance-name">Lock</span>
+                </button>
+              </div>
+              <div class="pv-badges">
+                <span class="pv-badge pv-badge--gesture" aria-label="Gesture control"><span
+                    class="icon icon--hand icon-sm icon-muted" aria-hidden="true"></span> Gesture Control</span>
+                <span class="pv-badge pv-badge--voice" aria-label="Voice assistant"><span
+                    class="icon icon--mic icon-sm icon-muted" aria-hidden="true"></span> Voice Assistant</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Smart Home Appliances</h3>
+              <div class="project-context">
+                <p><strong>Problem:</strong> Manual switches are rigid, inaccessible for mobility-limited users, and
+                  waste energy when forgotten.</p>
+                <p><strong>Role:</strong> IoT system design, sensor/device integration, gesture and voice command logic
+                </p>
+              </div>
+              <div class="project-tags">
+                <span class="tag">IoT</span>
+                <span class="tag">Python</span>
+                <span class="tag">Gesture Recognition</span>
+                <span class="tag">Voice Assistant</span>
+                <span class="tag">Sensors</span>
+                <span class="tag">ESP32</span>
+              </div>
+              <p class="project-outcome"><strong>Outcome:</strong> Working prototype controlling appliances hands-free
+                via gestures and voice, combining IoT hardware with intelligent input recognition.</p>
+              <div class="project-links">
+                <a href="https://github.com/VISHWA-K114/AI-Smart-Home" class="link-btn" target="_blank" rel="noopener"
+                  aria-label="GitHub Repository">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: BDD Automation Testing Framework (REPLACES old BDD) -->
+          <article class="project-card" style="--delay-index: 2;">
+            <div class="project-visual project-visual--bdd" aria-hidden="true">
+              <div class="pv-code-block" role="code" aria-label="Gherkin test example">
+                <pre class="pv-gherkin"><code><span class="gh-keyword">Feature:</span> User Login
+<span class="gh-keyword">Scenario:</span> Successful login with valid credentials
+  <span class="gh-keyword">Given</span> the user is on the login page
+  <span class="gh-keyword">When</span> they enter valid email and password
+  <span class="gh-keyword">And</span> click the login button
+  <span class="gh-keyword">Then</span> they should be redirected to the dashboard</code></pre>
+              </div>
+              <div class="pv-test-badges">
+                <span class="pv-test-badge pv-test-badge--passed" aria-label="24 tests passed">✓ 24 passed</span>
+                <span class="pv-test-badge pv-test-badge--failed" aria-label="0 tests failed">✖ 0 failed</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">BDD Automation Testing Framework</h3>
+              <div class="project-context">
+                <p><strong>Problem:</strong> Manual testing is slow, error-prone, and unreadable by non-technical
+                  teammates.</p>
+                <p><strong>Role:</strong> Framework design, Page Object Model, Gherkin scenarios, test case
+                  implementation</p>
+              </div>
+              <div class="project-tags">
+                <span class="tag">Java</span>
+                <span class="tag">Selenium</span>
+                <span class="tag">Cucumber</span>
+                <span class="tag">TestNG</span>
+              </div>
+              <p class="project-outcome"><strong>Outcome:</strong> Reusable framework evaluating UI behavior across test
+                cases with plain-English (Given/When/Then) scenarios anyone can understand.</p>
+              <div class="project-links">
+                <a href="https://github.com/VISHWA-K114/BDD-Test-Framework" class="link-btn" target="_blank"
+                  rel="noopener" aria-label="GitHub Repository">GitHub →</a>
+                <a href="/projects/bdd-framework/" class="link-btn" aria-label="Case Study">Case Study →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: MEDI Expire Alert System (EXISTING - KEEP) -->
+          <article class="project-card" style="--delay-index: 3;">
+            <div class="project-visual project-visual--medi" aria-hidden="true">
+              <div class="pt-icon-ring"><span class="icon icon--pill icon-xl icon-accent" aria-hidden="true"></span>
+              </div>
+              <div class="pt-lines">
+                <span class="pt-pill pill-warn"><span class="icon icon--alert icon-sm icon-muted"
+                    aria-hidden="true"></span> Expires in 2 days</span>
+                <span class="pt-pill pill-ok"><span class="icon icon--check icon-sm icon-muted"
+                    aria-hidden="true"></span> Stock OK</span>
+                <span class="pt-pill pill-ok"><span class="icon icon--check icon-sm icon-muted"
+                    aria-hidden="true"></span> Stock OK</span>
+                <span class="pt-pill pill-crit"><span class="icon icon--cross icon-sm icon-muted"
+                    aria-hidden="true"></span> Expired — Remove</span>
+              </div>
+              <span class="pt-badge"><span class="icon icon--bell icon-sm icon-muted" aria-hidden="true"></span> Expiry
+                Alerts</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">MEDI-EXPIRE ALERT SYSTEM</h3>
+              <div class="project-context">
+                <p><strong>Problem:</strong> Medicine expiry dates are easy to miss, leading to waste and unsafe stock.
+                </p>
+                <p><strong>Role:</strong> Responsive UI, data entry, expiry-status tracking, alert display</p>
+              </div>
+              <div class="project-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">MongoDB</span>
+              </div>
+              <p class="project-outcome"><strong>Outcome:</strong> Responsive application for recording medicines,
+                tracking expiry dates and surfacing expired and near-expiry stock, built on structured data flows.</p>
+              <div class="project-links">
+                <a href="https://github.com/VISHWA-K114/Medi-Expire" class="link-btn" target="_blank" rel="noopener"
+                  aria-label="GitHub Repository">GitHub →</a>
+                <a href="projects/medi-expire/" class="link-btn" aria-label="Case Study">Case Study →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" aria-hidden="true">
+
+    <!-- 5. PROCESS -->
+    <section id="process" class="process section reveal">
+      <div class="container">
+        <p class="section-label">My Approach</p>
+        <h2 class="section-title">How I Work</h2>
+        <div class="process-timeline">
+          <article class="process-step">
+            <p class="step-number">01</p>
+            <h3>Discover</h3>
+            <p>Understand the problem, constraints, and who I'm building for before writing a single line.</p>
+          </article>
+          <div class="process-connector" aria-hidden="true"></div>
+          <article class="process-step">
+            <p class="step-number">02</p>
+            <h3>Build</h3>
+            <p>Develop front-end and back-end together, so interface, logic and data layers all line up.</p>
+          </article>
+          <div class="process-connector" aria-hidden="true"></div>
+          <article class="process-step">
+            <p class="step-number">03</p>
+            <h3>Validate</h3>
+            <p>Test, debug and iterate. Does it solve the problem and hold up on edge cases?</p>
+          </article>
+          <div class="process-connector" aria-hidden="true"></div>
+          <article class="process-step">
+            <p class="step-number">04</p>
+            <h3>Refine</h3>
+            <p>Polish usability, document decisions and ship with a clean handoff.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" aria-hidden="true">
+
+    <!-- 6. SKILLS -->
+    <section id="skills" class="skills section reveal">
+      <div class="container">
+        <p class="section-label">What I Build With</p>
+        <h2 class="section-title">Skills — by capability</h2>
+        <div class="capability-grid">
+          <article class="capability-card">
+            <span class="icon icon--brain icon-2xl icon-accent capability-icon" aria-hidden="true"></span>
+            <h3>Programming Languages</h3>
+            <p>The foundations I build on.</p>
+            <div class="skill-pills">
+              <span class="pill">Java</span>
+              <span class="pill">Python</span>
+              <span class="pill">SQL</span>
+            </div>
+          </article>
+          <article class="capability-card">
+            <span class="icon icon--palette icon-2xl icon-accent capability-icon" aria-hidden="true"></span>
+            <h3>Web Development</h3>
+            <p>Clean, responsive interfaces from design to browser.</p>
+            <div class="skill-pills">
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">React</span>
+              <span class="pill">Responsive Web Design</span>
+            </div>
+          </article>
+          <article class="capability-card">
+            <span class="icon icon--database icon-2xl icon-accent capability-icon" aria-hidden="true"></span>
+            <h3>Backend & Database</h3>
+            <p>Server logic and data storage for full-stack apps.</p>
+            <div class="skill-pills">
+              <span class="pill">Node.js</span>
+              <span class="pill">MongoDB</span>
+            </div>
+          </article>
+          <article class="capability-card">
+            <span class="icon icon--tools icon-2xl icon-accent capability-icon" aria-hidden="true"></span>
+            <h3>Development Tools</h3>
+            <p>Everyday tooling for building and collaborating.</p>
+            <div class="skill-pills">
+              <span class="pill">Git</span>
+              <span class="pill">GitHub</span>
+              <span class="pill">VS Code</span>
+              <span class="pill">Figma</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" aria-hidden="true">
+
+    <!-- 7. EXPERIENCE -->
+    <section id="experience" class="experience section reveal">
+      <div class="container">
+        <p class="section-label">Background</p>
+        <h2 class="section-title">Where I've worked & learned</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <time class="timeline-date" datetime="2026-04">April 2026 – May 2026</time>
+            <h3 class="timeline-title">Full-Stack Web Development Intern — Prodigy InfoTech</h3>
+            <ul class="timeline-bullets">
+              <li>Developed responsive web application features across front-end and back-end modules using modern web
+                technologies</li>
+              <li>Implemented input validation, UI behaviour, data handling and responsive design</li>
+              <li>Debugged application issues and refined features to improve usability, functionality and overall user
+                experience</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <time class="timeline-date" datetime="2025-06">June 2025 – August 2025</time>
+            <h3 class="timeline-title">Software Developer Intern — Crescent Info Tech, Erode</h3>
+            <ul class="timeline-bullets">
+              <li>Developed application features using Java and web technologies while following structured software
+                development practices</li>
+              <li>Implemented application logic and contributed to functional, user-focused software features</li>
+              <li>Worked with development workflows and debugging practices to identify and resolve application issues
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <h3 class="section-title section-title--sub">Education</h3>
+        <div class="education-card">
+          <h3>B.Tech in Information Technology</h3>
+          <p class="education-school">Nandha College of Technology (Autonomous)</p>
+          <p class="education-meta">2023 – 2027 · CGPA 7.5/10</p>
+        </div>
+
+        <h3 class="section-title section-title--sub">Certifications</h3>
+        <div class="cert-grid">
+          <article class="cert-card">
+            <span class="icon icon--ai icon-xl icon-accent cert-icon" aria-hidden="true"></span>
+            <h4 class="cert-name">Google AI Essentials</h4>
+            <p class="cert-issuer">Google, Coursera · 2026</p>
+            <p class="cert-why">Foundations of using generative AI tools effectively and responsibly.</p>
+          </article>
+          <article class="cert-card">
+            <span class="icon icon--design icon-xl icon-accent cert-icon" aria-hidden="true"></span>
+            <h4 class="cert-name">Graphic Design</h4>
+            <p class="cert-issuer">Coursera · 2026</p>
+            <p class="cert-why">Visual design fundamentals that support interface work.</p>
+          </article>
+          <article class="cert-card">
+            <span class="icon icon--code icon-xl icon-accent cert-icon" aria-hidden="true"></span>
+            <h4 class="cert-name">Claude Code in Action</h4>
+            <p class="cert-issuer">Anthropic · 2026</p>
+            <p class="cert-why">Hands-on AI-assisted development workflows.</p>
+          </article>
+          <article class="cert-card">
+            <span class="icon icon--workflow icon-xl icon-accent cert-icon" aria-hidden="true"></span>
+            <h4 class="cert-name">Advanced n8n AI Workflows</h4>
+            <p class="cert-issuer">Free Academy.AI · 2026</p>
+            <p class="cert-why">Building automated workflows with AI and integrations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" aria-hidden="true">
+
+    <!-- 8. WHAT'S NEXT -->
+    <section id="exploring" class="exploring section reveal">
+      <div class="container">
+        <p class="section-label">Always Learning</p>
+        <h2 class="section-title">What's next</h2>
+        <div class="exploration-grid">
+          <article class="exploration-card">
+            <span class="icon icon--automation icon-3xl icon-accent exploration-icon" aria-hidden="true"></span>
+            <h3>AI-Assisted Development</h3>
+            <p>Using AI tools such as Claude Code to build, debug and review software faster without losing code
+              quality.</p>
+          </article>
+          <article class="exploration-card">
+            <span class="icon icon--repeat icon-3xl icon-accent exploration-icon" aria-hidden="true"></span>
+            <h3>Workflow Automation</h3>
+            <p>Designing AI-powered automations with n8n to connect services and remove repetitive work.</p>
+          </article>
+          <article class="exploration-card">
+            <span class="icon icon--growth icon-3xl icon-accent exploration-icon" aria-hidden="true"></span>
+            <h3>Scalable Software</h3>
+            <p>Writing reliable, maintainable code and learning how applications grow from small projects to production
+              systems.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" aria-hidden="true">
+
+    <!-- 9. CONTACT -->
+    <section id="contact" class="contact section reveal">
+      <div class="container">
+        <div class="contact-inner">
+          <div class="contact-text">
+            <h2>Let's build something.</h2>
+            <p>I'm open to internships, projects, or just a good conversation. Reach out and let's see what we can make
+              together.</p>
+            <ul class="contact-links">
+              <li><a href="mailto:vishwaclg114@gmail.com"><span class="icon icon--mail icon-md icon-muted"
+                    aria-hidden="true"></span> vishwaclg114@gmail.com</a></li>
+              <li><a href="tel:+919786081912"><span class="icon icon--phone icon-md icon-muted"
+                    aria-hidden="true"></span> +91 97860 81912</a></li>
+              <li><a href="https://github.com/VISHWA-K114" target="_blank" rel="noopener"><span
+                    class="icon icon--github icon-md icon-muted" aria-hidden="true"></span> github.com/VISHWA-K114</a>
+              </li>
+              <li><a href="https://www.linkedin.com/in/vishwa-k06/" target="_blank" rel="noopener"><span
+                    class="icon icon--linkedin icon-md icon-muted" aria-hidden="true"></span>
+                  linkedin.com/in/vishwa-k06</a></li>
+            </ul>
+          </div>
+          <form id="contactForm" class="contact-form" action="https://formspree.io/f/xyzabc123" method="POST"
+            novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Say hello, ask a question, or pitch an idea..."
+                rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <hr class="divider" aria-hidden="true">
+
+  <!-- 10. FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">Built from scratch with HTML, CSS & JS · Dharapuram, Tamil Nadu</p>
+      <p class="footer-exploring">Currently exploring: AI-assisted development & workflow automation</p>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="guidelines.html">Guidelines</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="https://github.com/VISHWA-K114" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/vishwa-k06/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="resume.pdf" download>Resume ↓</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { createHalftoneReveal } from './halftone-reveal.js';
+
+    // Configuration - single place to swap image
+    // TODO: replace with '/assets/hero-bg.jpg' (my own image). Use a same-origin file to avoid CORS issues with WebGL textures.
+    const HERO_BG = {
+      src: 'background.md/background_image.png',
+      mode: 'mono',
+      shape: 'dot',
+      cellSize: 6,
+      angle: 45,
+      inkColor: '#f4f1ea',
+      paperColor: '#120f17',
+      revealRadius: 160
+    };
+
+    // Initialize HalftoneReveal with WebGL fallback
+    const container = document.getElementById('hero-halftone');
+    if (container) {
+      const canvas = document.createElement('canvas');
+      const gl = canvas.getContext('webgl2');
+      if (gl) {
+        createHalftoneReveal(container, HERO_BG);
+      } else {
+        container.style.backgroundImage = `url(${HERO_BG.src})`;
+        container.style.backgroundSize = 'cover';
+        container.style.backgroundPosition = 'center';
+        container.style.backgroundColor = HERO_BG.paperColor;
+        console.log('WebGL2 not supported, showing static fallback');
+      }
+    }
+
+    // Register Service Worker
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then((reg) => console.log('SW registered:', reg.scope))
+          .catch((err) => console.log('SW registration failed:', err));
+      });
+    }
+  </script>
+  <script src="script.js"></script>
+</body>
+
+</html>

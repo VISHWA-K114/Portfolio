@@ -1,0 +1,27 @@
+/* HalftoneReveal CSS - from React Bits */
+.halftone-reveal {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.halftone-reveal-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Hero integration - add to your main CSS */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  touch-action: pan-y;
+}
+
+.hero-bg.halftone-reveal {
+  position: absolute;
+}
